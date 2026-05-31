@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+x64/
+*.dll
+*.pdb
+*.lib
+*.exp
+*.obj
+*.ipdb
+*.iobj
+*.ilk
+
+# Visual Studio
+.vs/
+*.user
+
+# Diagnostics / logs
+plugin_diag.log
+*.log

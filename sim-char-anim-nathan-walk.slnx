@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="sim-char-anim-nathan-walk.vcxproj" Id="bc34dc71-93a8-4f9e-9ab5-edc1070e89b8" />
+</Solution>
